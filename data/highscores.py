@@ -38,6 +38,10 @@ def save_highscores_to_file(highscores):
     except Exception as e:
         print(f'Error saving highscores: {e}')
 
+def save_highscores(highscores):
+    """Save highscores to file (alias for save_highscores_to_file)"""
+    save_highscores_to_file(highscores)
+
 def add_highscore(category_id, name, score):
     """Add a new highscore"""
     highscores = load_highscores()

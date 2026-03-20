@@ -1,6 +1,12 @@
 {
   "mathematics": [
     {
+      "name": "TestPlayer123",
+      "score": 5,
+      "categoryId": "mathematics",
+      "date": "2026-03-20T09:26:24.523218"
+    },
+    {
       "name": "albina",
       "score": 4,
       "categoryId": "mathematics",
@@ -14,7 +20,14 @@
     }
   ],
   "physics": [],
-  "sport": [],
+  "sport": [
+    {
+      "name": "vova",
+      "score": 2,
+      "categoryId": "sport",
+      "date": "2026-03-20T09:27:45.117031"
+    }
+  ],
   "chemistry": [
     {
       "name": "lilia",

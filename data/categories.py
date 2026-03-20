@@ -2,21 +2,25 @@ categories = [
     {
         'id': 'mathematics',
         'name': 'Mathematics',
-        'description': 'Test your math skills'
+        'description': 'Test your mathematical skills',
+        'icon': '🧮'
     },
     {
         'id': 'physics',
         'name': 'Physics',
-        'description': 'Explore physics concepts'
+        'description': 'Explore the laws of nature',
+        'icon': '⚛️'
     },
     {
         'id': 'sport',
-        'name': 'Sport',
-        'description': 'Sports trivia and facts'
+        'name': 'Sports',
+        'description': 'Sports knowledge quiz',
+        'icon': '⚽'
     },
     {
         'id': 'chemistry',
         'name': 'Chemistry',
-        'description': 'Chemistry knowledge'
+        'description': 'Chemical reactions and elements',
+        'icon': '🧪'
     }
 ]
